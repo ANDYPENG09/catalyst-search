@@ -2,6 +2,17 @@
 name: catalyst-search
 version: 1.0.0
 license: MIT
+category: 学术研究
+platforms:
+  - WorkBuddy
+  - Claude Code
+  - Cursor
+  - OpenClaw
+  - Hermes
+  - QClaw
+  - ima
+  - Codex
+allowed-tools: WebSearch WebFetch
 description: |-
   催化领域文献检索技能。根据用户提供的催化剂主题、反应类型或材料体系，从开放网络（ScienceDirect/arXiv/OpenAlex/Google Scholar 等）检索并整理相关催化研究文献，输出结构化的文献综述信息（文献矩阵 + 支撑结论 + 验证建议）。可与 catalyst-design 协作——本技能的结构化输出即作为 catalyst-design 的输入。
   Catalysis literature search skill. Given a user-provided catalyst topic, reaction type, or material system, retrieve and organize relevant catalysis research papers from the open web (ScienceDirect / arXiv / OpenAlex / Google Scholar, etc.), and output structured literature-review information (literature matrix + supporting conclusions + validation suggestions). Can collaborate with catalyst-design — its structured output is consumed directly as catalyst-design's input.
