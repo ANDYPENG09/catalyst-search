@@ -38,7 +38,7 @@ skillhub install catalyst-search
 ## Structure
 - `SKILL.md` — skill entry point
 - `references/` — capabilities, reaction systems
-- `templates/` — GB7714 citation, literature matrix, HTML report
+- `templates/` — GB7714 citation, literature matrix
 
 ## Pairs with
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — catalyst design guidance skill
@@ -84,7 +84,7 @@ skillhub install catalyst-search
 ## 结构
 - `SKILL.md` — skill 入口
 - `references/` — 能力边界、反应体系
-- `templates/` — GB7714 引用、文献矩阵、HTML 报告
+- `templates/` — GB7714 引用、文献矩阵
 
 ## 配套
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — 催化剂设计指导技能
