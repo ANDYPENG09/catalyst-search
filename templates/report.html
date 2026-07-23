@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- 催化文献检索报告模板 / Catalysis literature search report template -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>催化文献检索报告 / Catalysis Literature Search Report</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; margin: 32px; color: #1a1a1a; }
+  h1 { font-size: 20px; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 12px; font-size: 13px; }
+  th, td { border: 1px solid #d0d0d0; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #eef3fb; }
+  .meta { color: #666; font-size: 12px; }
+  .oa-online { color: #0f6e56; } .oa-pay { color: #993c1d; }
+  .conclusion { background: #f7f9fc; padding: 12px; border-radius: 8px; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <h1>催化文献检索报告 / Catalysis Literature Search Report</h1>
+  <p class="meta">检索来源：开放网络（WebSearch academic + WebFetch） · 生成日期：__DATE__<br>
+    Source: open web (WebSearch academic + WebFetch) · Date: __DATE__</p>
+
+  <h2>一、文献列表 / I. Literature list</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>序号<br>No.</th>
+        <th>标题<br>Title</th>
+        <th>作者<br>Authors</th>
+        <th>期刊/来源<br>Journal/Source</th>
+        <th>年份<br>Year</th>
+        <th>DOI</th>
+        <th>反应类型<br>Reaction</th>
+        <th>催化剂体系<br>Catalyst</th>
+        <th>关键指标<br>Key metrics</th>
+        <th>OA状态<br>OA status</th>
+        <th>相关性<br>Relevance</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>__TITLE__</td><td>__AUTHORS__</td><td>__VENUE__</td><td>__YEAR__</td><td>__DOI__</td><td>HER</td><td>PtCo</td><td>η@10mA, ECSA</td><td class="oa-online">在线<br>Online</td><td>高<br>High</td></tr>
+      <!-- 按 templates/literature_matrix.md 逐行补充 / Append rows per templates/literature_matrix.md -->
+    </tbody>
+  </table>
+
+  <h2>二、支撑结论 / II. Supporting conclusions</h2>
+  <ul>
+    <li>__CONCLUSION_1__</li>
+    <li>__CONCLUSION_2__</li>
+  </ul>
+
+  <h2>三、验证建议 / III. Validation suggestions</h2>
+  <p>__VALIDATION__（如 XRD/TEM/XPS 表征、RDE/MEA 测试、对照实验 / e.g., XRD/TEM/XPS characterization, RDE/MEA tests, control experiments）</p>
+
+  <div class="conclusion">
+    <strong>说明 / Note：</strong>本报告文献均经开放网络检索，引用以 GB/T 7714 格式标注（见 templates/citation_gb7714.md）；付费墙文献仅提供摘要与 DOI，全文获取需机构授权。
+    <!-- All papers in this report are retrieved from the open web; citations follow GB/T 7714 (see templates/citation_gb7714.md). Paywalled papers provide abstract and DOI only; full text requires institutional access. -->
+  </div>
+</body>
+</html>
