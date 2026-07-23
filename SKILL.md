@@ -1,5 +1,7 @@
 ---
 name: catalyst-search
+version: 1.0.0
+license: MIT
 description: |-
   催化领域文献检索技能。根据用户提供的催化剂主题、反应类型或材料体系，从开放网络（ScienceDirect/arXiv/OpenAlex/Google Scholar 等）检索并整理相关催化研究文献，输出结构化的文献综述信息（文献矩阵 + 支撑结论 + 验证建议）。可与 catalyst-design 协作——本技能的结构化输出即作为 catalyst-design 的输入。
   Catalysis literature search skill. Given a user-provided catalyst topic, reaction type, or material system, retrieve and organize relevant catalysis research papers from the open web (ScienceDirect / arXiv / OpenAlex / Google Scholar, etc.), and output structured literature-review information (literature matrix + supporting conclusions + validation suggestions). Can collaborate with catalyst-design — its structured output is consumed directly as catalyst-design's input.
@@ -9,10 +11,24 @@ agent_created: true
 # 催化文献检索 (Catalyst Search)
 
 ## 何时使用 | When to use
-- 用户要"查催化文献 / 找催化剂论文 / 检索 XX 催化剂 / 文献综述"
-  - Users asking to "search catalyst literature / find catalyst papers / retrieve XX catalyst / do a literature review"
+- 用户要"查催化文献 / 找催化剂论文 / 检索 XX 催化剂 / 文献综述 / 催化剂研究进展 / 帮我找几篇 XX 的文章"
+  - Users asking to "search catalyst literature / find catalyst papers / retrieve XX catalyst / do a literature review / catalyst research progress / find me some papers on XX"
 - 典型输入：催化剂主题、反应类型（HER/OER/ORR/PEMWE/光催化）、材料体系（Pt/C、PtCo、HEA、SAC、IrO₂ 等）
   - Typical input: catalyst topic, reaction type (HER/OER/ORR/PEMWE/photocatalysis), material system (Pt/C, PtCo, HEA, SAC, IrO₂, etc.)
+
+## 何时不使用 | When NOT to use
+- 催化剂设计/选型建议（组分、合成路线）→ 用 `catalyst-design`（本技能只检索文献，不给设计建议）
+  - Catalyst design/selection advice (composition, synthesis route) → use `catalyst-design` (this skill only retrieves literature, gives no design advice)
+- 非催化领域的文献检索（如纯有机合成、药物化学）→ 不适用
+  - Non-catalysis literature search (e.g., pure organic synthesis, medicinal chemistry) → not applicable
+- 仅需查一个已知 DOI 的论文 → 用 WebFetch 直接抓取即可
+  - Just fetching a paper with a known DOI → use WebFetch directly
+
+## 前置条件 | Prerequisites
+- 需 `WebSearch`（topic=academic）与 `WebFetch` 工具可用；二者不可用则无法检索
+  - Requires `WebSearch` (topic=academic) and `WebFetch`; without them retrieval is impossible
+- 本技能自带检索要点（`references/`）与输出模板（`templates/`），不依赖任何付费数据库账号
+  - Ships with search essentials (`references/`) and output templates (`templates/`); depends on no paid-database account
 
 ## 输入接口 | Input interface
 - **必填 | Required**：检索主题（自然语言，含以下之一即可：反应类型 / 材料体系 / 性能目标）
@@ -84,3 +100,11 @@ agent_created: true
   - Note the search source (open web) and availability status at the end of output.
 - 检索结果字段差异大，WebSearch 返回块需自行解析标题/作者/来源/年份
   - Search-result fields vary widely; parse title/authors/source/year from WebSearch output blocks yourself.
+- **安全与权限 | Safety & permissions**：本技能仅用 WebSearch/WebFetch 访问公开学术网页；不执行系统命令、不写入用户文件、不登录任何付费数据库、不收集或外传用户数据。
+  - This skill only accesses public academic pages via WebSearch/WebFetch; runs no system commands, writes no user files, logs into no paid database, collects or exfiltrates no user data.
+
+## 示例 | Example
+- **输入**：检索"碱性 HER 单原子催化剂，近 5 年"
+- **输出**：文献矩阵（3–5 篇，含标题/作者/期刊/年份/DOI/反应类型/催化剂体系/关键指标η₁₀与Tafel/OA状态/摘要要点/相关性）+ 支撑结论（如"Ru SAs/N-C 的 η₁₀ 低至 29 mV，水解离能垒降至 ~0.5 eV"）+ 验证建议（XPS 确认单原子分散、RDE 测 η₁₀/Tafel、DFT 算 ΔG_H*）。
+  - Input: search "alkaline HER single-atom catalysts, last 5 years"
+  - Output: a literature matrix (3–5 papers with full fields) + supporting conclusions (e.g., Ru SAs/N-C reaches η₁₀ 29 mV, water-dissociation barrier ~0.5 eV) + validation suggestions (XPS for atom dispersion, RDE for η₁₀/Tafel, DFT for ΔG_H*).
