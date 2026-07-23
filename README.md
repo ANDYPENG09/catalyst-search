@@ -2,6 +2,8 @@
 
 > A bilingual **catalysis literature search skill** for AI agents. Standard `SKILL.md` format.
 
+**⭐ GitHub — https://github.com/ANDYPENG09/catalyst-search-skill** · If this skill helps you, please **Star** the repo and check out the companion [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill).
+
 ## Introduction
 
 A catalysis literature search skill. Given a catalyst topic, reaction type, or material system, it retrieves and organizes relevant papers from the open web (ScienceDirect / arXiv / OpenAlex / Google Scholar) into a structured literature matrix (title / authors / journal / year / DOI / reaction / catalyst system / key metrics / OA status / abstract highlights) + supporting conclusions + validation suggestions. Prioritizes high-IF, highly cited, recent (5–10y) literature; cites in GB/T 7714. Its output feeds directly into `catalyst-design-skill`.
@@ -43,10 +45,18 @@ skillhub install catalyst-search
 ## Pairs with
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — catalyst design guidance skill
 
+## Related Links
+- 🔗 GitHub (source & issues): https://github.com/ANDYPENG09/catalyst-search-skill
+- 🔗 Companion skill — [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill): turns this skill's literature matrix into concrete catalyst design advice
+- 🛒 SkillHub: https://skillhub.cn/skills/catalyst-search-skill
+- 🐾 ClawHub: https://clawhub.ai/andypeng09/skills/catalyst-search-skill
+
 ## License
 MIT
 
 ---
+
+**⭐ GitHub — https://github.com/ANDYPENG09/catalyst-search-skill** · 如果本技能对你有帮助，欢迎点亮 **Star**，也欢迎试用配套的 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill)。
 
 ## 简介
 
@@ -88,6 +98,12 @@ skillhub install catalyst-search
 
 ## 配套
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — 催化剂设计指导技能
+
+## 相关链接
+- 🔗 GitHub（源码与反馈）：https://github.com/ANDYPENG09/catalyst-search-skill
+- 🔗 配套技能 —— [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill)：把本技能的文献矩阵转化为具体的催化剂设计建议
+- 🛒 SkillHub：https://skillhub.cn/skills/catalyst-search-skill
+- 🐾 ClawHub：https://clawhub.ai/andypeng09/skills/catalyst-search-skill
 
 ## 许可
 MIT
