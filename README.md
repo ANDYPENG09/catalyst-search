@@ -51,9 +51,6 @@ skillhub install catalyst-search
 - 🛒 SkillHub: https://skillhub.cn/skills/catalyst-search-skill
 - 🐾 ClawHub: https://clawhub.ai/andypeng09/skills/catalyst-search-skill
 
-## License
-MIT
-
 ---
 
 **⭐ GitHub — https://github.com/ANDYPENG09/catalyst-search-skill** · 如果本技能对你有帮助，欢迎点亮 **Star**，也欢迎试用配套的 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill)。
@@ -104,6 +101,3 @@ skillhub install catalyst-search
 - 🔗 配套技能 —— [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill)：把本技能的文献矩阵转化为具体的催化剂设计建议
 - 🛒 SkillHub：https://skillhub.cn/skills/catalyst-search-skill
 - 🐾 ClawHub：https://clawhub.ai/andypeng09/skills/catalyst-search-skill
-
-## 许可
-MIT

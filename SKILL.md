@@ -1,7 +1,6 @@
 ---
 name: catalyst-search
-version: 1.0.3
-license: MIT
+version: 1.0.4
 homepage: https://github.com/ANDYPENG09/catalyst-search-skill
 category: chemistry
 platforms:
@@ -95,7 +94,7 @@ agent_created: true
 ## Example
 
 - **Input**: search "alkaline HER single-atom catalysts, last 5 years".
-- **Output**: a literature matrix (3–5 papers with full fields) + supporting conclusions (e.g., Ru SAs / N-C reaches η₁₀ = 29 mV, water-dissociation barrier ≈ 0.5 eV) + validation suggestions (XPS for atom dispersion, RDE for η₁₀ / Tafel, DFT for ΔG_H*).
+  - **Output**: a literature matrix (3–5 papers with full fields) + supporting conclusions (e.g., Ru SAs / N-C reaches η₁₀ = 29 mV, water-dissociation barrier ≈ 0.5 eV) + validation suggestions (XPS for atom dispersion, RDE for η₁₀ / Tafel, DFT for ΔG_H*).
 
 ## Project home
 
@@ -181,7 +180,7 @@ agent_created: true
 ## 示例
 
 - **输入**:检索"碱性 HER 单原子催化剂,近 5 年"。
-- **输出**:文献矩阵(3–5 篇,含标题 / 作者 / 期刊 / 年份 / DOI / 反应类型 / 催化剂体系 / 关键指标 η₁₀ 与 Tafel / OA 状态 / 摘要要点 / 相关性)+ 支撑结论(如"Ru SAs / N-C 的 η₁₀ 低至 29 mV,水解离能垒降至 ≈ 0.5 eV")+ 验证建议(XPS 确认单原子分散、RDE 测 η₁₀ / Tafel、DFT 算 ΔG_H*)。
+  - **输出**:文献矩阵(3–5 篇,含标题 / 作者 / 期刊 / 年份 / DOI / 反应类型 / 催化剂体系 / 关键指标 η₁₀ 与 Tafel / OA 状态 / 摘要要点 / 相关性)+ 支撑结论(如"Ru SAs / N-C 的 η₁₀ 低至 29 mV,水解离能垒降至 ≈ 0.5 eV")+ 验证建议(XPS 确认单原子分散、RDE 测 η₁₀ / Tafel、DFT 算 ΔG_H*)。
 
 ## 项目主页
 
