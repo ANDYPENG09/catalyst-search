@@ -1,6 +1,6 @@
 ---
 name: catalyst-search
-version: 1.0.4
+version: 1.0.5
 homepage: https://github.com/ANDYPENG09/catalyst-search-skill
 category: chemistry
 platforms:
@@ -13,6 +13,7 @@ platforms:
   - ima
   - Codex
 allowed-tools: WebSearch WebFetch
+requires: WebSearch, WebFetch
 description: Catalysis literature search skill. Given a user-provided catalyst topic, reaction type, or material system, retrieve and organize relevant catalysis research papers from the open web (ScienceDirect, arXiv, OpenAlex, Google Scholar, etc.) and output structured literature-review information (literature matrix, supporting conclusions, and validation suggestions). Can collaborate with catalyst-design — its structured output is consumed directly as catalyst-design's input.
 agent_created: true
 ---
@@ -90,6 +91,13 @@ agent_created: true
 - Note the search source (open web) and availability status at the end of output.
 - Search-result fields vary widely; parse title / authors / source / year from WebSearch output blocks yourself.
 - **Safety and permissions**: this skill only accesses public academic pages via WebSearch / WebFetch; runs no system commands, writes no user files, logs into no paid database, and collects or exfiltrates no user data.
+
+## Common pitfalls (anti-patterns)
+
+- **Treating search output as design advice.** This skill only retrieves and organizes literature; do not derive catalyst composition or synthesis recommendations from the matrix alone — hand off to `catalyst-design`.
+- **Fabricating or guessing DOIs.** Never invent a DOI or metadata. If a paper lacks a verifiable DOI, mark it "unverified" and say so; do not fill the matrix with plausible-but-fake identifiers.
+- **Over-strict AND queries returning empty.** Combining too many AND constraints yields no results; relax or split groups (search HER + Pt + HEA separately, then merge) per the M2b fallback.
+- **Citing keyword-only hits as relevant.** Drop papers whose abstract does not explicitly contain the target reaction type and catalyst system (M5b validation).
 
 ## Example
 
@@ -176,6 +184,13 @@ agent_created: true
 - 输出末尾注明检索来源(开放网络)与可获取状态。
 - 检索结果字段差异大,WebSearch 返回块需自行解析标题 / 作者 / 来源 / 年份。
 - **安全与权限**:本技能仅用 WebSearch / WebFetch 访问公开学术网页;不执行系统命令、不写入用户文件、不登录任何付费数据库、不收集或外传用户数据。
+
+## 常见误用(反模式)
+
+- **把检索结果当设计建议**:本技能只检索与整理文献,不要仅凭文献矩阵推导催化剂组分或合成方案,应转交 `catalyst-design`。
+- **编造或臆测 DOI**:绝不虚构 DOI 或元数据;若某论文无可核实 DOI,标注"未核实"并说明,不要用看似合理但虚假的编号填空。
+- **过严的 AND 组合导致空结果**:多重 AND 叠加易返回空,宜放宽或拆组(HER + Pt + HEA 分别检索再合并),见 M2b 失败降级。
+- **把仅关键词命中的文献当相关**:剔除摘要未明确含目标反应类型与催化剂体系的论文,见 M5b 结果校验。
 
 ## 示例
 

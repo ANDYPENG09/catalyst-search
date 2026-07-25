@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/) · Versioning: [SemVer](
 
 ---
 
+## [1.0.5] — 2026-07-25
+
+- Convention/clarity: add `requires` metadata (WebSearch, WebFetch) and a "Common pitfalls (反模式)" section covering 4 frequent misuses (treating search as design advice, fabricating DOIs, over-strict AND queries, keyword-only hits) to improve TRACE Convention scoring.
+
 ## [1.0.4] — 2026-07-24
 
 Restore GitHub repo links; update metadata.
