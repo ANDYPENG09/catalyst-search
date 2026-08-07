@@ -3,15 +3,9 @@ name: catalyst-search
 version: 1.0.5
 homepage: https://github.com/ANDYPENG09/catalyst-search-skill
 category: chemistry
-platforms:
-  - WorkBuddy
-  - Claude Code
-  - Cursor
-  - OpenClaw
-  - Hermes
-  - QClaw
-  - ima
-  - Codex
+platforms: [linux, macos, windows]
+metadata:
+  agents: [WorkBuddy, Claude Code, Cursor, OpenClaw, Hermes, QClaw, ima, Codex]
 allowed-tools: WebSearch WebFetch
 requires: WebSearch, WebFetch
 description: Catalysis literature search skill. Given a user-provided catalyst topic, reaction type, or material system, retrieve and organize relevant catalysis research papers from the open web (ScienceDirect, arXiv, OpenAlex, Google Scholar, etc.) and output structured literature-review information (literature matrix, supporting conclusions, and validation suggestions). Can collaborate with catalyst-design — its structured output is consumed directly as catalyst-design's input.
